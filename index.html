@@ -3,433 +3,86 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <meta name="description" content="Savioli Tecnologia: desenvolvimento de sistemas, sites, suporte técnico, servidores e consultoria em TI para empresas.">
-  <title>Savioli Tecnologia</title>
+  <title>Savioli Tecnologia | TI, sistemas e suporte remoto</title>
+  <meta name="description" content="Suporte técnico, desenvolvimento de sistemas, sites, servidores e consultoria em TI para empresas de todo o Brasil. Atendimento 100% remoto.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://www.saviolitecnologia.com.br/">
+  <meta name="theme-color" content="#7628d8">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Savioli Tecnologia">
+  <meta property="og:title" content="Savioli Tecnologia | TI remota para empresas">
+  <meta property="og:description" content="Suporte técnico, sistemas sob medida, sites, servidores e consultoria em TI. Tecnologia que conecta.">
+  <meta property="og:url" content="https://www.saviolitecnologia.com.br/">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image" content="https://www.saviolitecnologia.com.br/assets/og-savioli.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/logo-savioli.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-:root {
-  --bg: #0a0c0f;
-  --surface: #13161b;
-  --surface-2: #1a1e25;
-  --line: #262b34;
-  --text: #eef1f5;
-  --muted: #8a93a3;
-  --accent: #c6ff3d;
-  --accent-ink: #0a0c0f;
-  --radius: 18px;
-  --display: "Space Grotesk", system-ui, sans-serif;
-  --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --mono: "JetBrains Mono", ui-monospace, monospace;
-}
-
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-
-body {
-  font-family: var(--body);
-  background: var(--bg);
-  color: var(--text);
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
-
-a { color: inherit; }
-.container { width: min(100% - 48px, 1200px); margin-inline: auto; }
-
-h1, h2, h3 { font-family: var(--display); line-height: 1.08; letter-spacing: -0.03em; }
-h1 { font-size: clamp(2.6rem, 6.4vw, 5.2rem); font-weight: 700; }
-h2 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 600; }
-h3 { font-size: 1.3rem; font-weight: 600; margin-bottom: 0.5rem; }
-p { color: var(--muted); }
-
-.label {
-  font-family: var(--mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: 1.2rem;
-}
-.muted { color: var(--muted); }
-.body-lg { font-size: 1.1rem; margin-top: 1.2rem; max-width: 56ch; }
-
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-
-/* BOTÕES */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
-  padding: 1rem 1.6rem;
-  border-radius: 999px;
-  font-family: var(--display);
-  font-weight: 600;
-  font-size: 1rem;
-  text-decoration: none;
-  border: 1.5px solid transparent;
-  cursor: pointer;
-  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
-}
-.btn:hover { transform: translateY(-2px); }
-.btn-accent { background: var(--accent); color: var(--accent-ink); }
-.btn-accent:hover { box-shadow: 0 10px 40px -8px rgba(198, 255, 61, 0.55); }
-.btn-outline { border-color: var(--line); color: var(--text); }
-.btn-outline:hover { border-color: var(--accent); color: var(--accent); }
-.btn-sm { padding: 0.6rem 1.15rem; font-size: 0.92rem; }
-.btn-block { width: 100%; }
-
-/* TOPBAR */
-.topbar {
-  position: sticky; top: 0; z-index: 50;
-  background: rgba(10, 12, 15, 0.75);
-  backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line);
-}
-.nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
-
-.brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; }
-.brand-mark {
-  width: 42px; height: 42px; display: grid; place-items: center;
-  background: var(--accent); color: var(--accent-ink);
-  font-family: var(--display); font-weight: 700; font-size: 1.4rem;
-  border-radius: 12px;
-}
-.brand-name { font-family: var(--display); font-weight: 700; font-size: 1.15rem; line-height: 1; letter-spacing: -0.02em; }
-.brand-sub { display: block; font-family: var(--body); font-weight: 500; font-size: 0.72rem; color: var(--muted); letter-spacing: 0; margin-top: 4px; }
-
-.menu { display: flex; align-items: center; gap: 2rem; }
-.menu a:not(.btn) { text-decoration: none; font-weight: 500; font-size: 0.95rem; color: var(--muted); transition: color 0.2s; }
-.menu a:not(.btn):hover { color: var(--text); }
-
-.menu-toggle {
-  display: none; background: none; border: none; cursor: pointer;
-  width: 42px; height: 42px; flex-direction: column; justify-content: center; align-items: center; gap: 7px;
-}
-.menu-toggle span { display: block; width: 24px; height: 2px; background: var(--text); transition: transform 0.25s ease, opacity 0.2s; }
-.menu-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(4.5px) rotate(45deg); }
-.menu-toggle[aria-expanded="true"] span:nth-child(2) { transform: translateY(-4.5px) rotate(-45deg); }
-
-/* HERO */
-.hero { padding: 7rem 0 5rem; position: relative; }
-.hero::before {
-  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(60% 50% at 85% 0%, rgba(198, 255, 61, 0.12), transparent 70%),
-    linear-gradient(var(--line) 1px, transparent 1px) 0 0 / 100% 64px,
-    linear-gradient(90deg, var(--line) 1px, transparent 1px) 0 0 / 64px 100%;
-  mask-image: radial-gradient(ellipse at top, #000 30%, transparent 75%);
-  opacity: 0.6;
-}
-
-.tag {
-  display: inline-flex; align-items: center; gap: 0.6rem;
-  font-family: var(--mono); font-size: 0.82rem; color: var(--muted);
-  padding: 0.45rem 0.9rem;
-  border: 1px solid var(--line); border-radius: 999px;
-  background: var(--surface);
-  margin-bottom: 2rem;
-}
-.dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px rgba(198, 255, 61, 0.2); }
-
-.hl {
-  color: var(--accent);
-  position: relative; white-space: nowrap;
-}
-
-.hero-lead { font-size: 1.2rem; max-width: 60ch; margin: 2rem 0 2.5rem; }
-.hero-cta { display: flex; flex-wrap: wrap; gap: 0.9rem; }
-
-.hero-metrics {
-  list-style: none;
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  margin-top: 5rem; border-top: 1px solid var(--line);
-}
-.hero-metrics li { padding: 1.6rem 1.5rem 0 0; display: grid; gap: 0.25rem; }
-.hero-metrics strong { font-family: var(--display); font-size: 1.35rem; font-weight: 600; }
-.hero-metrics span { color: var(--muted); font-size: 0.95rem; }
-
-/* TICKER */
-.ticker { border-block: 1px solid var(--line); background: var(--surface); overflow: hidden; padding: 1.1rem 0; }
-.ticker-track {
-  display: flex; gap: 3rem; width: max-content;
-  animation: scroll 38s linear infinite;
-  font-family: var(--display); font-size: 1.3rem; font-weight: 500; color: var(--muted);
-}
-.ticker-track span { display: inline-flex; align-items: center; gap: 3rem; white-space: nowrap; }
-.ticker-track span::after { content: "✦"; color: var(--accent); font-size: 0.9rem; }
-@keyframes scroll { to { transform: translateX(-50%); } }
-
-/* SEÇÕES */
-.section { padding: 7rem 0; }
-.section-dark { background: var(--surface); border-block: 1px solid var(--line); }
-.section-head { max-width: 760px; margin-bottom: 4rem; }
-
-/* BENTO SERVIÇOS */
-.bento {
-  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem;
-}
-.card {
-  position: relative;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 2rem;
-  transition: border-color 0.25s ease, transform 0.25s ease, background 0.25s ease;
-  display: flex; flex-direction: column;
-}
-.card:hover { border-color: rgba(198, 255, 61, 0.5); transform: translateY(-4px); background: var(--surface-2); }
-.card-wide { grid-column: span 2; }
-.card-num { font-family: var(--mono); font-size: 0.8rem; color: var(--accent); margin-bottom: 2.5rem; }
-.card p { font-size: 0.97rem; }
-.card-tag {
-  margin-top: auto; padding-top: 1.5rem;
-  align-self: flex-start;
-  font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;
-  color: var(--accent);
-  border: 1px solid rgba(198, 255, 61, 0.3);
-  border-radius: 999px; padding: 0.35rem 0.8rem; margin-top: 1.5rem;
-}
-
-/* DIFERENCIAIS */
-.split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 5rem; align-items: start; }
-.feature-list { list-style: none; display: grid; gap: 0; border-top: 1px solid var(--line); }
-.feature-list li {
-  display: grid; grid-template-columns: 56px 1fr; gap: 1rem;
-  padding: 1.8rem 0; border-bottom: 1px solid var(--line);
-}
-.feature-idx { font-family: var(--mono); color: var(--accent); font-size: 0.95rem; padding-top: 0.25rem; }
-.feature-list strong { font-family: var(--display); font-size: 1.2rem; font-weight: 600; display: block; margin-bottom: 0.35rem; }
-.feature-list p { font-size: 0.97rem; }
-
-/* PROCESSO */
-.timeline {
-  list-style: none;
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.1rem;
-  counter-reset: none;
-}
-.timeline li {
-  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-  padding: 2rem 1.8rem; position: relative; overflow: hidden;
-}
-.timeline li::after {
-  content: ""; position: absolute; left: 0; bottom: 0; height: 3px; width: 100%;
-  background: var(--accent); transform: scaleX(0); transform-origin: left;
-  transition: transform 0.4s ease;
-}
-.timeline li:hover::after { transform: scaleX(1); }
-.step { font-family: var(--mono); color: var(--accent); font-size: 0.9rem; display: block; margin-bottom: 3rem; }
-.timeline p { font-size: 0.95rem; }
-
-/* SOBRE */
-.about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 5rem; align-items: center; }
-.about h2 { margin-bottom: 0; }
-.about p:not(.label) + p { margin-top: 1rem; }
-.cta-box {
-  background: var(--accent); color: var(--accent-ink);
-  border-radius: 24px; padding: 2.8rem;
-}
-.cta-box h3 { font-size: 1.8rem; color: var(--accent-ink); }
-.cta-box p { color: rgba(10, 12, 15, 0.75); margin: 0.8rem 0 2rem; }
-.cta-box .btn-accent { background: var(--accent-ink); color: var(--accent); }
-.cta-box .btn-accent:hover { box-shadow: 0 10px 40px -8px rgba(0, 0, 0, 0.5); }
-
-/* CONTATO */
-.contact { display: grid; grid-template-columns: 1fr 1.2fr; gap: 5rem; align-items: start; }
-.contact-list { list-style: none; margin-top: 2.5rem; display: grid; gap: 1.6rem; }
-.contact-label { display: block; font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.3rem; }
-.contact-list a { font-family: var(--display); font-size: 1.4rem; font-weight: 600; text-decoration: none; transition: color 0.2s; }
-.contact-list a:hover { color: var(--accent); }
-
-.form {
-  background: var(--surface); border: 1px solid var(--line); border-radius: 24px;
-  padding: 2.5rem; display: grid; gap: 1.2rem;
-}
-.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
-.field { display: grid; gap: 0.5rem; }
-.field label { font-size: 0.85rem; font-weight: 500; color: var(--muted); }
-.field input, .field select, .field textarea {
-  font: inherit; color: var(--text);
-  background: var(--bg); border: 1.5px solid var(--line); border-radius: 12px;
-  padding: 0.85rem 1rem; width: 100%;
-  transition: border-color 0.2s, box-shadow 0.2s;
-}
-.field select option { background: var(--surface); }
-.field input:focus, .field select:focus, .field textarea:focus {
-  outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(198, 255, 61, 0.12);
-}
-.field textarea { resize: vertical; }
-.field .invalid { border-color: #ff6b6b; }
-.form-status { font-size: 0.95rem; min-height: 1.4em; color: var(--muted); }
-.form-status.ok { color: var(--accent); }
-.form-status.err { color: #ff8a8a; }
-.form-actions { display: grid; gap: 0.8rem; }
-.form-note { font-size: 0.85rem; color: var(--muted); }
-
-/* FOOTER */
-.footer { border-top: 1px solid var(--line); padding: 3rem 0; }
-.footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.5rem; }
-.footer-inner p { font-size: 0.92rem; }
-.brand-footer { pointer-events: none; }
-.copy { width: 100%; text-align: left; font-size: 0.85rem; color: var(--muted); }
-
-/* RESPONSIVO */
-@media (max-width: 960px) {
-  .bento { grid-template-columns: 1fr 1fr; }
-  .card-wide { grid-column: span 2; }
-  .split, .about, .contact { grid-template-columns: 1fr; gap: 3rem; }
-  .timeline { grid-template-columns: 1fr 1fr; }
-}
-
-@media (max-width: 720px) {
-  .container { width: min(100% - 32px, 1200px); }
-  .menu-toggle { display: flex; }
-  .menu {
-    position: absolute; top: 76px; left: 0; right: 0;
-    flex-direction: column; align-items: stretch; gap: 0;
-    background: var(--bg); border-bottom: 1px solid var(--line);
-    padding: 0.5rem 16px 1.5rem;
-    transform: translateY(-8px); opacity: 0; pointer-events: none;
-    transition: transform 0.25s ease, opacity 0.25s ease;
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://www.saviolitecnologia.com.br/#empresa",
+    "name": "Savioli Tecnologia",
+    "description": "Empresa de tecnologia: suporte técnico, desenvolvimento de sistemas, sites, servidores e consultoria em TI.",
+    "url": "https://www.saviolitecnologia.com.br/",
+    "logo": "https://www.saviolitecnologia.com.br/assets/logo-savioli.png",
+    "image": "https://www.saviolitecnologia.com.br/assets/og-savioli.png",
+    "telephone": "+55-11-99510-1704",
+    "email": "savioli.tecnologia@gmail.com",
+    "areaServed": {"@type": "Country", "name": "Brasil"},
+    "address": {"@type": "PostalAddress", "addressCountry": "BR"},
+    "priceRange": "$$",
+    "knowsLanguage": "pt-BR",
+    "sameAs": ["https://www.instagram.com/savioli.informatica"]
   }
-  .menu.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
-  .menu a:not(.btn) { padding: 1rem 0; border-bottom: 1px solid var(--line); }
-  .menu .btn { margin-top: 1rem; }
-  .nav { position: relative; }
-  .hero { padding: 4.5rem 0 3.5rem; }
-  .hero-metrics { grid-template-columns: 1fr; margin-top: 3rem; }
-  .hero-metrics li { padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
-  .section { padding: 4.5rem 0; }
-  .bento, .timeline { grid-template-columns: 1fr; }
-  .card-wide { grid-column: span 1; }
-  .form { padding: 1.6rem; }
-  .form-row { grid-template-columns: 1fr; }
-  .feature-list li { grid-template-columns: 40px 1fr; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
-}
-
-
-/* IDENTIDADE VISUAL SAVIOLI — paleta roxa e visual claro */
-:root {
-  --bg: #ffffff;
-  --surface: #faf8fd;
-  --surface-2: #f2eafb;
-  --line: #e8dff1;
-  --text: #21152e;
-  --muted: #6e6478;
-  --accent: #7628d8;
-  --accent-ink: #ffffff;
-  --radius: 20px;
-}
-body { background: var(--bg); color: var(--text); }
-p { color: var(--muted); }
-.label, .card-num, .card-tag, .feature-idx, .step { color: #7628d8; }
-:focus-visible { outline-color: #7628d8; }
-.btn-accent {
-  background: linear-gradient(110deg, #8d35ed 0%, #5a16a8 100%);
-  color: #fff;
-  box-shadow: 0 8px 22px rgba(111, 35, 201, .16);
-}
-.btn-accent:hover { box-shadow: 0 12px 28px rgba(111, 35, 201, .24); }
-.btn-outline { border-color: #d9c8ed; color: #4d236f; background: #fff; }
-.btn-outline:hover { border-color: #7628d8; color: #7628d8; background: #faf7ff; }
-.topbar { background: rgba(255,255,255,.88); border-bottom-color: #eee6f5; }
-.brand { gap: .7rem; }
-.brand-logo { width: 44px; height: 44px; object-fit: contain; flex: 0 0 auto; }
-.brand-name { color: #32104f; }
-.brand-sub { color: #786b86; }
-.menu a:not(.btn) { color: #6e6478; }
-.menu a:not(.btn):hover { color: #7628d8; }
-.hero::before {
-  background:
-    radial-gradient(48% 54% at 82% 8%, rgba(133, 48, 226, .13), transparent 72%),
-    linear-gradient(#eee6f5 1px, transparent 1px) 0 0 / 100% 64px,
-    linear-gradient(90deg, #eee6f5 1px, transparent 1px) 0 0 / 64px 100%;
-  opacity: .72;
-}
-.tag { color: #665573; border-color: #e8dff1; background: rgba(255,255,255,.88); }
-.dot { background: #8c35e8; box-shadow: 0 0 0 4px rgba(140,53,232,.14); }
-.hl { color: #7628d8; }
-.hero-metrics { border-top-color: #e8dff1; }
-.hero-metrics strong { color: #32104f; }
-.ticker { background: #f7f1fc; border-color: #e8dff1; }
-.ticker-track { color: #655272; }
-.ticker-track span::after { color: #8b35e8; }
-.section-dark { background: #faf8fd; border-color: #eee6f5; }
-.card, .timeline li, .form { background: #fff; border-color: #e8dff1; box-shadow: 0 8px 30px rgba(47,20,70,.035); }
-.card:hover { border-color: rgba(118,40,216,.42); background: #fdfbff; }
-.card-tag { border-color: rgba(118,40,216,.24); }
-.feature-list { border-top-color: #e8dff1; }
-.feature-list li { border-bottom-color: #e8dff1; }
-.timeline li::after { background: linear-gradient(90deg, #a64cff, #5a16a8); }
-.cta-box { background: linear-gradient(135deg, #8530df, #51118e); color: #fff; box-shadow: 0 18px 40px rgba(91,22,151,.16); }
-.cta-box h3 { color: #fff; }
-.cta-box p { color: rgba(255,255,255,.82); }
-.cta-box .btn-accent { background: #fff; color: #5c1a99; box-shadow: none; }
-.cta-box .btn-accent:hover { background: #f2e7ff; }
-.contact-list a { color: #32104f; }
-.contact-list a:hover { color: #7628d8; }
-.field label { color: #6e6478; }
-.field input, .field select, .field textarea { color: #21152e; background: #fff; border-color: #e1d5ed; }
-.field select option { background: #fff; color: #21152e; }
-.field input:focus, .field select:focus, .field textarea:focus { border-color: #8c35e8; box-shadow: 0 0 0 4px rgba(140,53,232,.12); }
-.form-status.ok { color: #4c8a36; }
-.footer { border-top-color: #e8dff1; background: #fff; }
-.copy { color: #81758d; }
-@media (max-width: 720px) {
-  .menu { background: #fff; border-bottom-color: #e8dff1; }
-  .brand-logo { width: 40px; height: 40px; }
-  .hero { padding-top: 4rem; }
-}
-
-</style>
+  </script>
 </head>
 <body>
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
-  <header class="topbar" id="topo">
+  <header class="topbar">
     <div class="container nav">
-      <a href="#topo" class="brand" aria-label="Savioli Tecnologia">
-        <img class="brand-logo" src="assets/logo-savioli.png" alt="" aria-hidden="true">
+      <a href="index.html" class="brand" aria-label="Savioli Tecnologia, página inicial">
+        <img class="brand-logo" src="assets/logo-savioli.png" alt="Logo da Savioli Tecnologia" width="44" height="44">
         <span class="brand-name">Savioli<span class="brand-sub">Tecnologia</span></span>
       </a>
       <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
         <span></span><span></span>
       </button>
       <nav class="menu" id="menu" aria-label="Principal">
-        <a href="#servicos">Serviços</a>
-        <a href="#diferenciais">Diferenciais</a>
-        <a href="#processo">Processo</a>
-        <a href="#contato" class="btn btn-accent btn-sm">Fale conosco</a>
+        <a href="index.html" aria-current="page">Início</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="cases.html">Cases</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" class="btn btn-accent btn-sm">Fale conosco</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <!-- HERO -->
+  <main id="conteudo">
     <section class="hero">
       <div class="container">
-        <p class="tag"><span class="dot"></span> Seu parceiro de tecnologia em Itu e região</p>
-        <h1>Tecnologia confiável para<br>o seu negócio <span class="hl">crescer.</span></h1>
-        <p class="hero-lead">Do suporte diário ao desenvolvimento de sistemas, ajudamos sua empresa a trabalhar com mais estabilidade, segurança e organização.</p>
+        <p class="tag"><span class="dot"></span> Tecnologia que conecta · 100% remoto</p>
+        <h1>TI remota para empresas: <span class="hl">sem complicação.</span></h1>
+        <p class="hero-lead">Sua empresa funcionando melhor com suporte técnico, sistemas sob medida, sites, servidores e consultoria em TI. Um parceiro só para cuidar da tecnologia do seu negócio, do dia a dia ao crescimento.</p>
         <div class="hero-cta">
-          <a href="#contato" class="btn btn-accent">Solicitar orçamento <span aria-hidden="true">→</span></a>
-          <a href="https://wa.me/5511995101704" class="btn btn-outline" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a href="contato.html" class="btn btn-accent">Solicitar orçamento <span aria-hidden="true">→</span></a>
+          <a href="https://wa.me/5511995101704?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Savioli." class="btn btn-outline" target="_blank" rel="noopener">Chamar no WhatsApp</a>
         </div>
-
         <ul class="hero-metrics">
           <li><strong>Sob medida</strong><span>soluções para a sua operação</span></li>
-          <li><strong>Remoto e presencial</strong><span>atendimento onde você precisar</span></li>
+          <li><strong>100% remoto</strong><span>atendimento para todo o Brasil</span></li>
           <li><strong>Suporte contínuo</strong><span>manutenção antes do problema</span></li>
         </ul>
       </div>
     </section>
 
-    <!-- FAIXA -->
     <div class="ticker" aria-hidden="true">
       <div class="ticker-track">
         <span>Sistemas</span><span>Sites</span><span>Suporte técnico</span><span>Servidores</span><span>Consultoria</span>
@@ -437,80 +90,99 @@ p { color: var(--muted); }
       </div>
     </div>
 
-    <!-- SERVIÇOS -->
-    <section class="section" id="servicos">
+    <section class="section" aria-labelledby="h-servicos">
       <div class="container">
         <div class="section-head">
-          <p class="label">01 — Serviços</p>
-          <h2>Tudo que a sua empresa precisa em TI, <span class="muted">num só parceiro.</span></h2>
+          <span class="label">01 · Serviços</span>
+          <h2 id="h-servicos">Tudo que a sua empresa precisa em TI, <span class="muted">num só parceiro.</span></h2>
         </div>
-
         <div class="bento">
           <article class="card card-wide">
             <span class="card-num">01</span>
             <h3>Desenvolvimento de sistemas</h3>
-            <p>Sistemas web e desktop feitos para o seu processo: estoque, vendas, financeiro, agenda, atendimento e controles internos.</p>
+            <p>Sistemas web e desktop para o seu processo: estoque, vendas, financeiro, agenda, atendimento e controles internos.</p>
             <span class="card-tag">Sob medida</span>
+            <a class="card-link" href="servicos.html#sistemas">Saiba mais →</a>
           </article>
           <article class="card">
             <span class="card-num">02</span>
             <h3>Sites e presença digital</h3>
-            <p>Sites institucionais, landing pages e portais responsivos, com hospedagem e otimização para buscas.</p>
+            <p>Sites institucionais, landing pages e portais responsivos, prontos para serem encontrados no Google.</p>
+            <a class="card-link" href="servicos.html#sites">Saiba mais →</a>
           </article>
           <article class="card">
             <span class="card-num">03</span>
             <h3>Suporte técnico</h3>
-            <p>Atendimento presencial e remoto para computadores, notebooks, impressoras e softwares do dia a dia.</p>
+            <p>Atendimento remoto para computadores, notebooks, impressoras e softwares do dia a dia.</p>
+            <a class="card-link" href="servicos.html#suporte">Saiba mais →</a>
           </article>
           <article class="card">
             <span class="card-num">04</span>
             <h3>Servidores e nuvem</h3>
             <p>Servidores locais e em nuvem, máquinas virtuais, compartilhamento de arquivos e acesso remoto seguro.</p>
+            <a class="card-link" href="servicos.html#servidores">Saiba mais →</a>
           </article>
           <article class="card">
             <span class="card-num">05</span>
             <h3>Consultoria em TI</h3>
             <p>Diagnóstico do seu ambiente, planejamento de investimentos e escolha das ferramentas certas.</p>
+            <a class="card-link" href="servicos.html#consultoria">Saiba mais →</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- DIFERENCIAIS -->
-    <section class="section section-dark" id="diferenciais">
+    <section class="section section-alt" aria-labelledby="h-cases">
+      <div class="container">
+        <div class="section-head">
+          <span class="label">02 · Cases e projetos</span>
+          <h2 id="h-cases">Projetos reais para empresas reais.</h2>
+          <p class="body-lg">Conheça alguns dos trabalhos que entregamos e como cada solução foi pensada para o problema do cliente.</p>
+        </div>
+        <div class="bento">
+          <article class="card">
+            <span class="card-num">Case</span>
+            <h3>Persona &amp; Você: gestão de agenda e reservas de coworking</h3>
+            <p>Agenda e reservas que levavam de 2 a 3 horas por dia passaram a ser automatizadas com um sistema sob medida.</p>
+            <a class="card-link" href="cases.html">Ver projeto →</a>
+          </article>
+          <article class="card">
+            <span class="card-num">Case</span>
+            <h3>Site institucional para terapeuta, com agendamento pelo WhatsApp</h3>
+            <p>Apresentação profissional, catálogo de terapias e agendamento direto, com estrutura pensada para o Google.</p>
+            <a class="card-link" href="cases.html">Ver projeto →</a>
+          </article>
+          <article class="card">
+            <span class="card-num">Case</span>
+            <h3>Persona &amp; Você</h3>
+            <p>Ver o case completo.</p>
+            <a class="card-link" href="cases.html">Ver projeto →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="h-diferenciais">
       <div class="container split">
         <div>
-          <p class="label">02 — Diferenciais</p>
-          <h2>Um parceiro de tecnologia, <span class="muted">não só um fornecedor.</span></h2>
+          <span class="label">03 · Diferenciais</span>
+          <h2 id="h-diferenciais">Um parceiro de tecnologia, <span class="muted">não só um fornecedor.</span></h2>
           <p class="body-lg">Entendemos a sua operação antes de propor qualquer solução e acompanhamos o resultado depois.</p>
         </div>
         <ul class="feature-list">
-          <li>
-            <span class="feature-idx">a.</span>
-            <div><strong>Atendimento direto</strong><p>Você fala com quem conhece o seu ambiente, sem intermediários.</p></div>
-          </li>
-          <li>
-            <span class="feature-idx">b.</span>
-            <div><strong>Transparência total</strong><p>Orçamento claro, prazo combinado por escrito e sem surpresas na fatura.</p></div>
-          </li>
-          <li>
-            <span class="feature-idx">c.</span>
-            <div><strong>Soluções sob medida</strong><p>Nada de pacote genérico. Cada projeto segue a necessidade real da empresa.</p></div>
-          </li>
-          <li>
-            <span class="feature-idx">d.</span>
-            <div><strong>Manutenção preventiva</strong><p>Monitoramos o ambiente para evitar paradas antes que elas aconteçam.</p></div>
-          </li>
+          <li><span class="feature-idx">a.</span><div><strong>Atendimento direto</strong><p>Você fala com quem conhece o seu ambiente, sem intermediários.</p></div></li>
+          <li><span class="feature-idx">b.</span><div><strong>Transparência total</strong><p>Orçamento claro, prazo combinado por escrito e sem surpresas na fatura.</p></div></li>
+          <li><span class="feature-idx">c.</span><div><strong>Soluções sob medida</strong><p>Nada de pacote genérico. Cada projeto segue a necessidade real da empresa.</p></div></li>
+          <li><span class="feature-idx">d.</span><div><strong>Manutenção preventiva</strong><p>Monitoramos o ambiente para evitar paradas antes que elas aconteçam.</p></div></li>
         </ul>
       </div>
     </section>
 
-    <!-- PROCESSO -->
-    <section class="section" id="processo">
+    <section class="section section-alt" aria-labelledby="h-processo">
       <div class="container">
         <div class="section-head">
-          <p class="label">03 — Processo</p>
-          <h2>Do primeiro contato ao suporte contínuo.</h2>
+          <span class="label">04 · Processo</span>
+          <h2 id="h-processo">Do primeiro contato ao suporte contínuo.</h2>
         </div>
         <ol class="timeline">
           <li><span class="step">01</span><h3>Entendimento</h3><p>Conversamos sobre sua operação, suas dores e seus objetivos.</p></li>
@@ -521,177 +193,32 @@ p { color: var(--muted); }
       </div>
     </section>
 
-    <!-- SOBRE -->
-    <section class="section section-dark" id="sobre">
-      <div class="container about">
-        <div>
-          <p class="label">04 — Sobre</p>
-          <h2>Savioli Tecnologia</h2>
-          <p class="body-lg">Somos uma empresa de tecnologia focada em soluções para negócios que precisam de estabilidade, segurança e eficiência.</p>
-          <p>Unimos desenvolvimento de software e infraestrutura de TI num único parceiro, para que a sua empresa não precise lidar com vários fornecedores. Nossa missão é tirar a tecnologia do caminho da sua operação e colocá-la a favor do seu crescimento.</p>
-        </div>
+    <section class="section" aria-labelledby="h-cta">
+      <div class="container">
         <aside class="cta-box">
-          <h3>Sua empresa merece um TI bem cuidado.</h3>
+          <h2 id="h-cta">Sua empresa merece um TI bem cuidado.</h2>
           <p>Conte como sua empresa trabalha hoje. Vamos entender suas necessidades e indicar o melhor caminho.</p>
-          <a href="#contato" class="btn btn-accent btn-block">Começar agora <span aria-hidden="true">→</span></a>
+          <a href="contato.html" class="btn btn-accent">Começar agora <span aria-hidden="true">→</span></a>
         </aside>
-      </div>
-    </section>
-
-    <!-- CONTATO -->
-    <section class="section" id="contato">
-      <div class="container contact">
-        <div>
-          <p class="label">05 — Contato</p>
-          <h2>Vamos conversar?</h2>
-          <p class="body-lg">Preencha o formulário ou use um dos canais abaixo.</p>
-
-          <ul class="contact-list">
-            <li>
-              <span class="contact-label">Telefone / WhatsApp</span>
-              <a href="tel:+5511995101704">(11) 99510-1704</a>
-            </li>
-            <li>
-              <span class="contact-label">E-mail</span>
-              <a href="mailto:fesavi.negocios@gmail.com">fesavi.negocios@gmail.com</a>
-            </li>
-          </ul>
-        </div>
-
-        <form class="form" id="contact-form" novalidate>
-          <div class="form-row">
-            <div class="field">
-              <label for="nome">Nome *</label>
-              <input id="nome" name="nome" type="text" autocomplete="name" required>
-            </div>
-            <div class="field">
-              <label for="empresa">Empresa</label>
-              <input id="empresa" name="empresa" type="text" autocomplete="organization">
-            </div>
-          </div>
-          <div class="form-row">
-            <div class="field">
-              <label for="email">E-mail *</label>
-              <input id="email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="field">
-              <label for="telefone">Telefone / WhatsApp</label>
-              <input id="telefone" name="telefone" type="tel" autocomplete="tel">
-            </div>
-          </div>
-          <div class="field">
-            <label for="servico">Serviço de interesse</label>
-            <select id="servico" name="servico">
-              <option value="">Selecione</option>
-              <option>Desenvolvimento de sistemas</option>
-              <option>Sites e presença digital</option>
-              <option>Suporte técnico</option>
-              <option>Servidores e nuvem</option>
-              <option>Consultoria em TI</option>
-              <option>Outro</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="mensagem">Mensagem *</label>
-            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
-          </div>
-          <div class="form-actions">
-            <button type="submit" class="btn btn-accent btn-block">Enviar pelo WhatsApp <span aria-hidden="true">→</span></button>
-          </div>
-          <p class="form-note">Ao enviar, abrimos o WhatsApp ou o e-mail com a sua mensagem pronta. Você só precisa confirmar o envio.</p>
-          <p class="form-status" role="status" aria-live="polite"></p>
-        </form>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div class="brand brand-footer">
-        <img class="brand-logo" src="assets/logo-savioli.png" alt="" aria-hidden="true">
-        <span class="brand-name">Savioli<span class="brand-sub">Tecnologia</span></span>
+      <div class="brand">
+        <img class="brand-logo" src="assets/logo-savioli.png" alt="" width="40" height="40">
+        <span class="brand-name">Savioli<span class="brand-sub">Tecnologia · Atendimento remoto</span></span>
       </div>
-      <p>(11) 99510-1704 · fesavi.negocios@gmail.com</p>
-      <p class="copy">&copy; <span id="ano"></span> Savioli Tecnologia</p>
+      <nav class="footer-nav" aria-label="Rodapé">
+        <a href="index.html">Início</a><a href="servicos.html">Serviços</a><a href="cases.html">Cases</a><a href="sobre.html">Sobre</a><a href="contato.html">Contato</a>
+      </nav>
+      <p>(11) 99510-1704 · savioli.tecnologia@gmail.com · <a href="https://www.instagram.com/savioli.informatica" target="_blank" rel="noopener">Instagram</a></p>
+      <p class="copy">&copy; <span id="ano"></span> Savioli Tecnologia. Todos os direitos reservados.</p>
     </div>
   </footer>
 
-  <script>
-// Ano automático no rodapé
-document.getElementById("ano").textContent = new Date().getFullYear();
-
-// Menu mobile
-const toggle = document.querySelector(".menu-toggle");
-const menu = document.getElementById("menu");
-
-function fecharMenu() {
-  menu.classList.remove("open");
-  toggle.setAttribute("aria-expanded", "false");
-  toggle.setAttribute("aria-label", "Abrir menu");
-}
-
-toggle.addEventListener("click", () => {
-  const aberto = menu.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", String(aberto));
-  toggle.setAttribute("aria-label", aberto ? "Fechar menu" : "Abrir menu");
-});
-
-menu.querySelectorAll("a").forEach((link) => link.addEventListener("click", fecharMenu));
-
-// Formulário
-// Não há servidor para receber os dados. Por isso, o formulário monta a mensagem
-// e abre o WhatsApp ou o e-mail do próprio visitante, já preenchidos.
-const WHATSAPP = "5511995101704";
-const EMAIL = "fesavi.negocios@gmail.com";
-
-const form = document.getElementById("contact-form");
-const status = form.querySelector(".form-status");
-
-function validar() {
-  let valido = true;
-  form.querySelectorAll("[required]").forEach((campo) => {
-    const vazio = !campo.value.trim();
-    const emailInvalido = campo.type === "email" && campo.value && !/^\S+@\S+\.\S+$/.test(campo.value);
-    campo.classList.toggle("invalid", vazio || emailInvalido);
-    if (vazio || emailInvalido) valido = false;
-  });
-  return valido;
-}
-
-function montarMensagem() {
-  const dados = new FormData(form);
-  const linhas = [
-    "Olá! Vim pelo site da Savioli.",
-    "",
-    `Nome: ${dados.get("nome") || "-"}`,
-    `Empresa: ${dados.get("empresa") || "-"}`,
-    `E-mail: ${dados.get("email") || "-"}`,
-    `Telefone: ${dados.get("telefone") || "-"}`,
-    `Serviço de interesse: ${dados.get("servico") || "-"}`,
-    "",
-    "Mensagem:",
-    dados.get("mensagem") || "-",
-  ];
-  return linhas.join("\n");
-}
-
-function mostrarStatus(texto, tipo) {
-  status.className = `form-status ${tipo}`;
-  status.textContent = texto;
-}
-
-// Enviar pelo WhatsApp (botão principal)
-form.addEventListener("submit", (event) => {
-  event.preventDefault();
-  if (!validar()) {
-    mostrarStatus("Preencha os campos obrigatórios com dados válidos.", "err");
-    return;
-  }
-  const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(montarMensagem())}`;
-  window.open(url, "_blank", "noopener");
-  mostrarStatus("Abrimos o WhatsApp com a sua mensagem pronta. É só enviar.", "ok");
-});
-
-</script>
+  <a class="wa-float" href="https://wa.me/5511995101704" target="_blank" rel="noopener">WhatsApp</a>
+  <script src="script.js" defer></script>
 </body>
 </html>
